@@ -1,0 +1,31 @@
+{
+  "name": "nodejs-module-demo",
+  "version": "1.0.0",
+  "description": "演示Node.js中调用JS和TS方法的多种方式",
+  "main": "main.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node main.js",
+    "test": "node main.js",
+    "ts:build": "tsc",
+    "ts:start": "tsc && node dist/main.js",
+    "ts:watch": "tsc --watch",
+    "ts:dev": "ts-node -r tsconfig-paths/register src/main.ts",
+    "ts:run": "ts-node -r tsconfig-paths/register"
+  },
+  "keywords": [
+    "nodejs",
+    "module",
+    "commonjs",
+    "es6",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.0",
+    "tsconfig-paths": "^4.2.0",
+    "typescript": "^5.0.0"
+  }
+}
